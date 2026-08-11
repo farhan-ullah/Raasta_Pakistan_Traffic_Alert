@@ -345,7 +345,8 @@ class _AnnouncementsScreenState extends State<AnnouncementsScreen> {
                                 btnSs(() => posting = false);
                                 if (ctx.mounted) {
                                   final msg = e.toString();
-                                  final hint = msg.contains('Staff authentication') ||
+                                  final hint =
+                                      msg.contains('Staff authentication') ||
                                           msg.contains('authentication')
                                       ? ' Log out and log in again with your admin password.'
                                       : '';
@@ -709,9 +710,9 @@ class _AnnouncementCard extends StatelessWidget {
                   height: 1.7,
                 ),
               ),
-              const SizedBox(height: 20),
+              const SizedBox(height: 10),
               const Divider(),
-              const SizedBox(height: 12),
+              const SizedBox(height: 6),
               _row(Icons.account_balance_rounded, 'Department', ann.department),
               _row(
                 Icons.location_on_rounded,
@@ -720,6 +721,7 @@ class _AnnouncementCard extends StatelessWidget {
               ),
               _row(Icons.visibility_rounded, 'Views', '${ann.views}'),
               _row(Icons.schedule_rounded, 'Published', ann.timeAgo),
+              const Divider(),
             ],
           ),
         ),
